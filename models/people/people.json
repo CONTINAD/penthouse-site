@@ -1,0 +1,296 @@
+{
+ "hero_m": {
+  "file": "hero_m.glb",
+  "sex": "m",
+  "kind": "hero",
+  "height": 1.803,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 6740,
+   "hair": 0,
+   "lod1": 1499
+  },
+  "source": "Male_Adult_11",
+  "kb": 867
+ },
+ "hero_f": {
+  "file": "hero_f.glb",
+  "sex": "f",
+  "kind": "hero",
+  "height": 1.751,
+  "hip": 0.9234,
+  "tris": {
+   "lod0": 7964,
+   "hair": 1104,
+   "lod1": 1498
+  },
+  "source": "Female_Adult_17",
+  "kb": 956
+ },
+ "beach_m1": {
+  "file": "beach_m1.glb",
+  "sex": "m",
+  "kind": "ped",
+  "height": 1.804,
+  "hip": 0.8957,
+  "tris": {
+   "lod0": 7358,
+   "hair": 0,
+   "lod1": 1499
+  },
+  "source": "Sports_Male_01",
+  "kb": 657
+ },
+ "beach_m2": {
+  "file": "beach_m2.glb",
+  "sex": "m",
+  "kind": "ped",
+  "height": 1.804,
+  "hip": 0.8926,
+  "tris": {
+   "lod0": 7520,
+   "hair": 0,
+   "lod1": 1499
+  },
+  "source": "Sports_Male_04",
+  "kb": 545
+ },
+ "beach_f1": {
+  "file": "beach_f1.glb",
+  "sex": "f",
+  "kind": "ped",
+  "height": 1.733,
+  "hip": 0.9253,
+  "tris": {
+   "lod0": 8480,
+   "hair": 0,
+   "lod1": 1498
+  },
+  "source": "Sports_Female_01",
+  "kb": 645
+ },
+ "beach_f2": {
+  "file": "beach_f2.glb",
+  "sex": "f",
+  "kind": "ped",
+  "height": 1.753,
+  "hip": 0.9236,
+  "tris": {
+   "lod0": 8150,
+   "hair": 4208,
+   "lod1": 1499
+  },
+  "source": "Female_Party_01",
+  "kb": 996
+ },
+ "city_m1": {
+  "file": "city_m1.glb",
+  "sex": "m",
+  "kind": "ped",
+  "height": 1.809,
+  "hip": 0.8953,
+  "tris": {
+   "lod0": 7064,
+   "hair": 0,
+   "lod1": 1498
+  },
+  "source": "Male_Adult_16",
+  "kb": 753
+ },
+ "city_m2": {
+  "file": "city_m2.glb",
+  "sex": "m",
+  "kind": "ped",
+  "height": 1.796,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 6842,
+   "hair": 0,
+   "lod1": 1499
+  },
+  "source": "Male_Adult_14",
+  "kb": 894
+ },
+ "city_m3": {
+  "file": "city_m3.glb",
+  "sex": "m",
+  "kind": "ped",
+  "height": 1.812,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 7456,
+   "hair": 760,
+   "lod1": 1497
+  },
+  "source": "Male_Adult_05",
+  "kb": 1179
+ },
+ "city_f1": {
+  "file": "city_f1.glb",
+  "sex": "f",
+  "kind": "ped",
+  "height": 1.736,
+  "hip": 0.9236,
+  "tris": {
+   "lod0": 7368,
+   "hair": 1840,
+   "lod1": 1497
+  },
+  "source": "Female_Adult_05",
+  "kb": 1094
+ },
+ "city_f2": {
+  "file": "city_f2.glb",
+  "sex": "f",
+  "kind": "ped",
+  "height": 1.735,
+  "hip": 0.9279,
+  "tris": {
+   "lod0": 8648,
+   "hair": 584,
+   "lod1": 1498
+  },
+  "source": "Female_Adult_02",
+  "kb": 1135
+ },
+ "city_f3": {
+  "file": "city_f3.glb",
+  "sex": "f",
+  "kind": "ped",
+  "height": 1.739,
+  "hip": 0.9237,
+  "tris": {
+   "lod0": 8950,
+   "hair": 1764,
+   "lod1": 1497
+  },
+  "source": "Female_Adult_15",
+  "kb": 1045
+ },
+ "cop_m": {
+  "file": "cop_m.glb",
+  "sex": "m",
+  "kind": "cop",
+  "height": 1.855,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 7594,
+   "hair": 0,
+   "lod1": 1496
+  },
+  "source": "Police_Male_05",
+  "kb": 610
+ },
+ "cop_f": {
+  "file": "cop_f.glb",
+  "sex": "f",
+  "kind": "cop",
+  "height": 1.777,
+  "hip": 0.927,
+  "tris": {
+   "lod0": 8458,
+   "hair": 0,
+   "lod1": 1498
+  },
+  "source": "Pilot_Female_02",
+  "kb": 568
+ },
+ "gang_1": {
+  "file": "gang_1.glb",
+  "sex": "m",
+  "kind": "gang",
+  "height": 1.813,
+  "hip": 0.896,
+  "tris": {
+   "lod0": 6434,
+   "hair": 0,
+   "lod1": 1497
+  },
+  "source": "Male_Adult_18",
+  "kb": 427
+ },
+ "gang_2": {
+  "file": "gang_2.glb",
+  "sex": "m",
+  "kind": "gang",
+  "height": 1.807,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 6722,
+   "hair": 0,
+   "lod1": 1499
+  },
+  "source": "Male_Adult_12",
+  "kb": 888
+ },
+ "gang_3": {
+  "file": "gang_3.glb",
+  "sex": "m",
+  "kind": "gang",
+  "height": 1.812,
+  "hip": 0.895,
+  "tris": {
+   "lod0": 7084,
+   "hair": 0,
+   "lod1": 1497
+  },
+  "source": "Male_Adult_17",
+  "kb": 1003
+ },
+ "giver_1": {
+  "file": "giver_1.glb",
+  "sex": "m",
+  "kind": "giver",
+  "height": 1.801,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 7326,
+   "hair": 0,
+   "lod1": 1498
+  },
+  "source": "Business_Male_04",
+  "kb": 815
+ },
+ "giver_2": {
+  "file": "giver_2.glb",
+  "sex": "f",
+  "kind": "giver",
+  "height": 1.79,
+  "hip": 0.9254,
+  "tris": {
+   "lod0": 8234,
+   "hair": 3280,
+   "lod1": 1499
+  },
+  "source": "Female_Party_02",
+  "kb": 1228
+ },
+ "giver_3": {
+  "file": "giver_3.glb",
+  "sex": "f",
+  "kind": "giver",
+  "height": 1.733,
+  "hip": 0.9238,
+  "tris": {
+   "lod0": 7460,
+   "hair": 0,
+   "lod1": 1498
+  },
+  "source": "Chef_Female_01",
+  "kb": 665
+ },
+ "giver_4": {
+  "file": "giver_4.glb",
+  "sex": "m",
+  "kind": "giver",
+  "height": 1.81,
+  "hip": 0.8961,
+  "tris": {
+   "lod0": 7512,
+   "hair": 0,
+   "lod1": 1498
+  },
+  "source": "Construction_Male_04",
+  "kb": 756
+ }
+}
