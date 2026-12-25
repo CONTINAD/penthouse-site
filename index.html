@@ -5,19 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Top Floor</title>
 <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-<meta name="description" content="A seaside town, a fast car, five people with work. Your coins pick the door your key opens." />
+<meta name="description" content="A seaside town, a fast car, five people with work. The more you hold, the higher you live." />
 <meta property="og:title" content="Top Floor" />
-<meta property="og:description" content="A seaside town, a fast car, five people with work. Your coins pick the door your key opens." />
+<meta property="og:description" content="A seaside town, a fast car, five people with work. The more you hold, the higher you live." />
 <meta property="og:image" content="https://continad.github.io/penthouse-site/share.jpg" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="theme-color" content="#0f2328" />
-  <script type="module" crossorigin src="./assets/index-DPXaI7gr.js"></script>
+<meta name="theme-color" content="#0f2328" />
+<link rel="preload" href="./fonts/limelight.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="./fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="./assets/index-m6iK7kLX.js"></script>
   <link rel="modulepreload" crossorigin href="./vendor/meshopt-Dguy5Ttd.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-3gUhetcO.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-bkq2b4RE.css">
 </head>
 <body>
 <canvas id="c"></canvas>
-<div id="ui"></div>
+<div id="front" aria-hidden="true"><picture><source media="(max-aspect-ratio: 4/5)" srcset="./ex/first-tall.webp" /><img src="./ex/first.webp" alt="" fetchpriority="high" /></picture><canvas></canvas></div>
+<div id="ui"></div>
+<main id="page">
+<section class="hero"><h1 class="sr">Top Floor</h1><div class="bar"><button class="play" type="button"><span>Play</span></button><div class="side"><p>A seaside town, a fast car, five people with work.</p><div class="links"><a class="down" href="#lift">Take the lift</a><button class="plain set" type="button" hidden>Settings</button></div></div></div><span class="say sr" role="status">Turning the lights on</span></section>
+<section class="lift" id="lift" aria-label="The lift, from the cellar to the top floor"><div class="cab">
+<div class="shaft"><div class="rooms"><img alt="The cellar: brick, a mattress, one bulb" data-src="./ex/home0.webp" /><video muted loop playsinline preload="none" data-poster="./show/cover.jpg" aria-label="The red car tearing through the park, umbrellas flying" data-src="./show/loop.mp4"></video><img alt="A room with one window on the park" data-src="./ex/home1.webp" /><img alt="A flat with a balcony over the palms" data-src="./ex/home2.webp" /><img alt="A suite that fills a whole floor" data-src="./ex/home3.webp" /><img alt="The top floor, glass on every side" data-src="./ex/home4.webp" /></div><button class="hold" type="button" aria-label="Pause the film" hidden></button><div class="door l"></div><div class="door r"></div></div>
+<div class="sill"><div class="num" aria-hidden="true"><span></span></div><div class="words">
+<article><div><h2>Everybody starts here</h2><p>A mattress, a bulb and the whole town outside. Free, no coins, no sign-in.</p></div></article>
+<article><div><h2>Five people have work</h2><p>Finish a job and you own one share of that hour’s creator fees. <span class="yet">The coin isn’t out yet, so today it is play money.</span></p></div><ul class="plates jobs"><li><b>Rosa</b>needs ice, fast</li><li><b>Dez</b>wants his car back</li><li><b>Ines</b>lost a bag to four men</li><li><b>Cass</b>needs a fourth driver</li><li><b>Bo</b>needs a car chase</li></ul></article>
+<article><div><h2>Your coins pick your floor</h2><p>Places 51 to 122 get a room with a window on the park.</p></div><ul class="plates"></ul></article>
+<article><div><h2>Four doors to a floor</h2><p>Places 11 to 50. A flat, with a balcony over the palms.</p></div><ul class="plates"></ul></article>
+<article><div><h2>A whole floor each</h2><p>Places 2 to 10. Somebody buys more than you, and you carry your boxes to the lift.</p></div><ul class="plates"></ul></article>
+<article><div><h2>One person lives here</h2><p>The biggest holder gets all of it. Never more health, speed or damage. Just the view.</p></div><ul class="plates"></ul></article>
+<article class="roof"><button class="play" type="button"><span>Play</span></button><div><h2>That’s the whole town</h2><p>Your car is down there, by the park. One player for now, and the game runs everybody else.</p></div></article>
+</div><p class="who" hidden></p></div>
+<div class="wall"><div class="dial" aria-hidden="true"><i></i></div><nav class="panel" aria-label="Floors"><a href="#lift" style="top:89.500%" aria-label="Cellar"><span>C</span></a><a href="#lift" style="top:73.500%" aria-label="Street"><span>G</span></a><a href="#lift" style="top:57.500%" aria-label="Floor 5"><span>5</span></a><a href="#lift" style="top:41.300%" aria-label="Floor 14"><span>14</span></a><a href="#lift" style="top:25.300%" aria-label="Floor 24"><span>24</span></a><a href="#lift" style="top:9.300%" aria-label="Floor 29, the top"><span>29</span></a></nav></div>
+</div></section>
+</main>
 </body>
 </html>
